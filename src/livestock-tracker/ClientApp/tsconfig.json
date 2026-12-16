@@ -9,7 +9,6 @@
     "noFallthroughCasesInSwitch": true,
     "sourceMap": true,
     "declaration": false,
-    "downlevelIteration": true,
     "experimentalDecorators": true,
     "moduleResolution": "bundler",
     "importHelpers": true,
@@ -17,19 +16,18 @@
     "module": "ES2022",
     "lib": ["ES2022", "dom"],
     "skipLibCheck": true,
-    "baseUrl": "src",
     "paths": {
-      "@env/*": ["environments/*"],
-      "@core/*": ["app/core/*"],
-      "@animal/*": ["app/features/animal/*"],
-      "@feed/*": ["app/features/feed/*"],
-      "@home/*": ["app/features/home/*"],
-      "@header/*": ["app/features/header/*"],
-      "@medical/*": ["app/features/medical/*"],
-      "@reports/*": ["app/features/reports/*"],
-      "@shared/*": ["app/shared/*"],
-      "@unit/*": ["app/features/unit/*"],
-      "@weight/*": ["app/features/weight/*"]
+      "@env/*": ["./src/environments/*"],
+      "@core/*": ["./src/app/core/*"],
+      "@animal/*": ["./src/app/features/animal/*"],
+      "@feed/*": ["./src/app/features/feed/*"],
+      "@home/*": ["./src/app/features/home/*"],
+      "@header/*": ["./src/app/features/header/*"],
+      "@medical/*": ["./src/app/features/medical/*"],
+      "@reports/*": ["./src/app/features/reports/*"],
+      "@shared/*": ["./src/app/shared/*"],
+      "@unit/*": ["./src/app/features/unit/*"],
+      "@weight/*": ["./src/app/features/weight/*"]
     }
   },
   "angularCompilerOptions": {
